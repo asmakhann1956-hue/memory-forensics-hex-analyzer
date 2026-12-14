@@ -67,12 +67,11 @@ Menu choices and the pattern length are typed in decimal.
 - Jump table (array of procedure addresses)
 - Irvine32 I/O and Windows console calls
 
-## Team
+
 
 | Name | Module |
-|---|---|
-| _Presenter 1_ | Module 1: Inspection & Search |
-| _Presenter 2_ | Module 2: Editing & Analysis |
+Asma Khan
+2510066
 
-**Course:** COAL  
-**University:** _your university_
+**COAL** 
+**Air University** 
